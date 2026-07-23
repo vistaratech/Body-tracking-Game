@@ -1,0 +1,19 @@
+{
+  "id": "fruit_ninja",
+  "name": "Fruit Ninja",
+  "version": "1.0",
+  "packageNames": [
+    "com.halfbrick.fruitninjafree",
+    "com.halfbrick.fruitninja"
+  ],
+  "gestures": {
+    "HAND_SLASH": {
+      "actionType": "PATH_SLASH",
+      "startPoint": { "x": 0.2, "y": 0.5 },
+      "endPoint": { "x": 0.8, "y": 0.5 },
+      "durationMs": 60,
+      "sensitivityMultiplier": 1.2,
+      "cooldownMs": 100
+    }
+  }
+}

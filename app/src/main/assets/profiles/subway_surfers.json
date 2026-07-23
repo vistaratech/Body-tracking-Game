@@ -1,0 +1,43 @@
+{
+  "id": "subway_surfers",
+  "name": "Subway Surfers",
+  "version": "1.0",
+  "packageNames": [
+    "com.kiloo.subwaysurf",
+    "com.sybo.subwaysurfers"
+  ],
+  "gestures": {
+    "JUMP": {
+      "actionType": "SWIPE",
+      "startPoint": { "x": 0.5, "y": 0.6 },
+      "endPoint": { "x": 0.5, "y": 0.2 },
+      "durationMs": 80,
+      "sensitivityMultiplier": 1.0,
+      "cooldownMs": 200
+    },
+    "DUCK": {
+      "actionType": "SWIPE",
+      "startPoint": { "x": 0.5, "y": 0.4 },
+      "endPoint": { "x": 0.5, "y": 0.8 },
+      "durationMs": 80,
+      "sensitivityMultiplier": 1.0,
+      "cooldownMs": 200
+    },
+    "LEAN_LEFT": {
+      "actionType": "SWIPE",
+      "startPoint": { "x": 0.6, "y": 0.5 },
+      "endPoint": { "x": 0.2, "y": 0.5 },
+      "durationMs": 80,
+      "sensitivityMultiplier": 1.0,
+      "cooldownMs": 200
+    },
+    "LEAN_RIGHT": {
+      "actionType": "SWIPE",
+      "startPoint": { "x": 0.4, "y": 0.5 },
+      "endPoint": { "x": 0.8, "y": 0.5 },
+      "durationMs": 80,
+      "sensitivityMultiplier": 1.0,
+      "cooldownMs": 200
+    }
+  }
+}

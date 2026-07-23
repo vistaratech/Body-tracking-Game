@@ -1,0 +1,43 @@
+{
+  "id": "temple_run",
+  "name": "Temple Run 2",
+  "version": "1.0",
+  "packageNames": [
+    "com.imangi.templerun2",
+    "com.imangi.templerun"
+  ],
+  "gestures": {
+    "JUMP": {
+      "actionType": "SWIPE",
+      "startPoint": { "x": 0.5, "y": 0.65 },
+      "endPoint": { "x": 0.5, "y": 0.15 },
+      "durationMs": 75,
+      "sensitivityMultiplier": 1.0,
+      "cooldownMs": 180
+    },
+    "DUCK": {
+      "actionType": "SWIPE",
+      "startPoint": { "x": 0.5, "y": 0.35 },
+      "endPoint": { "x": 0.5, "y": 0.85 },
+      "durationMs": 75,
+      "sensitivityMultiplier": 1.0,
+      "cooldownMs": 180
+    },
+    "LEAN_LEFT": {
+      "actionType": "SWIPE",
+      "startPoint": { "x": 0.7, "y": 0.5 },
+      "endPoint": { "x": 0.15, "y": 0.5 },
+      "durationMs": 75,
+      "sensitivityMultiplier": 1.0,
+      "cooldownMs": 180
+    },
+    "LEAN_RIGHT": {
+      "actionType": "SWIPE",
+      "startPoint": { "x": 0.3, "y": 0.5 },
+      "endPoint": { "x": 0.85, "y": 0.5 },
+      "durationMs": 75,
+      "sensitivityMultiplier": 1.0,
+      "cooldownMs": 180
+    }
+  }
+}

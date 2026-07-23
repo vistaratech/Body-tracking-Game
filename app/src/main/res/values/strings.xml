@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Motion Control Overlay</string>
+    <string name="accessibility_service_label">Motion Control Touch Service</string>
+    <string name="accessibility_service_description">Translates camera-tracked body motion gestures into touch input controls for supported games like Subway Surfers.</string>
+    <string name="title_profile_manager">Game Profile Plugins</string>
+    <string name="title_training">Gesture Training Wizard</string>
+    <string name="status_tracking_optimal">Tracking Optimal</string>
+    <string name="status_tracking_low">Low Quality Tracking - Step into Camera View</string>
+    <string name="status_tracking_paused">Tracking Paused</string>
+</resources>
